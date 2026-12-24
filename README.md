@@ -77,6 +77,7 @@
 ### Calidad, DevOps, Cloud y Observabilidad
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -100,7 +101,7 @@
 | [**Music Player AI**](https://github.com/axl-zero/music-player) | Prototipo Android | Kotlin, Jetpack Compose, Material 3, Media3/ExoPlayer, DataStore | Reproductor de música local offline para Android con cola, favoritos, temporizador y mezclas heurísticas |
 | [**Reconocimiento de matrículas y barrera**](https://github.com/axl-zero/Reconocimiento-de-matriculas-y-barrera-automatica) | Prototipo IoT | Python, OpenCV, Tesseract/EasyOCR, Google Sheets API | Sistema modular de lectura de placas colombianas con hilos separados, caché y barrera simulada orientado a Raspberry Pi |
 | [**Reservas de Espacios Uniguajira 2.0**](https://github.com/axl-zero/reservas-espacios-uniguajira-2.0) | Prototipo web | Python, Django, SQLite, Bootstrap 5, `django-allauth` | Gestión de reservas universitarias con disponibilidad, control de conflictos horarios, agenda diaria y reportes |
-| [**Estructuras de Datos Visuales**](https://github.com/axl-zero/proyectos-universidad) | Académico | Java, Swing / AWT | Aplicación de escritorio con visualización interactiva de pila, cola, listas enlazadas (simple, doble, circular), ordenamiento y búsqueda binaria |
+| [**CyberLab — Estructuras de Datos**](https://cyberlab-estructuras.pages.dev) ([repo](https://github.com/axl-zero/proyectos-universidad)) | En producción | React 19, TypeScript, Vite, Tailwind, Framer Motion, Cloudflare Pages + Java Swing | Laboratorio interactivo de pilas, colas, 4 listas enlazadas, ordenamiento (con benchmark en Web Worker), búsqueda binaria y código sincronizado en Pseudo/Java/Python |
 
 ### Repositorios de práctica y fundamentos
 - [`python-aprendizaje-inicial`](https://github.com/axl-zero/python-aprendizaje-inicial) — Primeros ejercicios de lógica en Python y apuntes básicos de CMD.
